@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: radial-gradient(circle at top left, #0a0a0a, #000);
+    color: #c9ffcb;
+    font-family: 'Roboto Mono', monospace;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+div {
+    background: rgba(10, 20, 10, 0.9);
+    border: 1px solid #0f0;
+    box-shadow: 0 0 25px rgba(0, 255, 0, 0.15);
+    padding: 40px;
+    border-radius: 15px;
+    width: 340px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+div:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 30px rgba(0, 255, 100, 0.4);
+}
+
+h1 {
+    color: #7fff7f;
+    text-shadow: 0 0 10px #00ff80, 0 0 20px #00ff40;
+    margin-bottom: 20px;
+}
+
+hr {
+    height: 2px;
+    border: none;
+    background: linear-gradient(90deg, #00ff88, #00ff33);
+    margin-bottom: 25px;
+}
+
+select {
+    background-color: #111;
+    border: 1px solid #0f0;
+    color: #aaffaa;
+    padding: 12px;
+    border-radius: 8px;
+    width: 100%;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+select:hover {
+    background-color: #0c0;
+    color: #000;
+}
+
+button {
+    margin-top: 25px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #00ff80, #00cc66);
+    color: #000;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px #00ff99;
+}
+
+#res {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 10px;
+    background: rgba(0, 255, 100, 0.05);
+    border: 1px solid #0f0;
+    font-size: 0.95rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #0f0;
+    padding: 10px;
+}
+
+th {
+    background: #002200;
+    color: #7fff7f;
+}
+
+td {
+    background-color: #001800;
+}
+
+tr:hover {
+    background: rgba(0, 255, 0, 0.1);
+}
+
